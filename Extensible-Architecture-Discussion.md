@@ -21,4 +21,8 @@ The answer from @jameseb7 is brilliant.
 
 > That's how [cargo](https://github.com/rust-lang/cargo) works. It's not particularly complex, it just runs the executable `cargo-<subcommand>` (in `~/.cargo/bin/` or the PATH) when it encounters a subcommand that isn't in the list of built-in commands. You maybe want to start by looking at the function [`execute_external_subcommand()`](https://github.com/rust-lang/cargo/blob/master/src/bin/cargo/main.rs#L166).
 
-**Therefore** let's build something akin to `cargo` itself.
+So's the answer by `Michael-F-Bryan`
+
+> The mdbook project uses a similar system for plugins.  https://github.com/rust-lang/mdBook
+
+**Therefore** let's build something akin to `mdBook`.
